@@ -214,7 +214,7 @@ footer li a{transition:.2s}
 footer li a:hover{color:#5fc3dc;padding-left:4px}
 footer .contact-list li{display:flex;gap:12px}
 footer .contact-list i{color:#5fc3dc;margin-top:5px}
-.footer-bottom{border-top:1px solid rgba(255,255,255,.08);padding:22px 0;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.85rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.08);padding:22px 0;display:flex;justify-content:center;text-align:center;gap:12px;flex-wrap:wrap;font-size:.85rem}
 .footer-bottom a:hover{color:#5fc3dc}
 .footer-bottom nav{display:flex;gap:22px}
 
@@ -600,8 +600,7 @@ footer .contact-list i{color:#5fc3dc;margin-top:5px}
       </div>
     </div>
     <div class="footer-bottom">
-      <span>&copy; <span id="year">2026</span> Dr. Bharat Kankane, Super Speciality Dental Centre. All rights reserved.</span>
-      <nav><a href="#">Privacy Policy</a><a href="#">Terms of Service</a></nav>
+      <span>Dr. Bharat Kankane, Super Speciality Dental Centre</span>
     </div>
   </div>
 </footer>
@@ -686,8 +685,6 @@ form.addEventListener('submit', e => {
   form.reset();
 });
 
-/* ===== Footer year ===== */
-$('#year').textContent = new Date().getFullYear();
 </script>
 </body>
 </html>
